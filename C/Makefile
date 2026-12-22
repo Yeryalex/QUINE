@@ -34,7 +34,7 @@ clean:
 	rm -f $(OBJS)
 
 fclean: clean
-	rm -f $(TARGETS) Colleen Sully Grace tmp_Colleen Grace_kid.c
+	rm -f $(TARGETS) Colleen Sully Sully_* Grace tmp_Colleen Grace_kid.c
 
 re: fclean all
 
